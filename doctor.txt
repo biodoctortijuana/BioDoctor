@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BioDoctor Mantenimiento Biomédico</title>
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #333;
+  }
+
+  header {
+    background: url('WhatsApp Image 2025-11-12 at 6.03.17 PM.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 200px;
+    position: relative;
+  }
+
+  header::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.6);
+  }
+
+  header img {
+    position: relative;
+    width: 160px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  header h1, header p {
+    position: relative;
+    z-index: 1;
+  }
+
+  header h1 {
+    font-size: 2.4em;
+    margin-top: 15px;
+    font-weight: 700;
+  }
+
+  header p {
+    font-size: 1.1em;
+    max-width: 700px;
+    margin: auto;
+  }
+
+  section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #004aad;
+    border-bottom: 2px solid #004aad;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+
+  .about {
+    line-height: 1.6;
+    font-size: 1.1em;
+    text-align: justify;
+  }
+
+  .team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    flex: 1 1 45%;
+    padding: 20px;
+  }
+
+  .card h3 {
+    color: #004aad;
+    margin-bottom: 5px;
+  }
+
+  .rating, .calendar, .prices {
+    margin-top: 40px;
+  }
+
+  .stars {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .stars input { display: none; }
+  .stars label {
+    font-size: 2em;
+    color: #ccc;
+    cursor: pointer;
+  }
+  .stars input:checked ~ label,
+  .stars label:hover,
+  .stars label:hover ~ label {
+    color: #FFD700;
+  }
+
+  textarea, input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 1em;
+  }
+
+  button {
+    background-color: #004aad;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+  }
+
+  button:hover {
+    background-color: #003c8f;
+  }
+
+  iframe {
+    width: 100%;
+    height: 500px;
+    border: 0;
+    border-radius: 10px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+
+  th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #004aad;
+    color: white;
+  }
+
+  footer {
+    background-color: #002f6c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="WhatsApp Image 2025-11-13 at 12.12.18 PM.jpeg" alt="Logo BioDoctor">
+  <h1>BioDoctor Mantenimiento Biomédico</h1>
+  <p>Profesionales en mantenimiento preventivo, correctivo y apoyo en quirófano – Tijuana, B.C.</p>
+</header>
+
+<section>
+ 
+  <h2>Quiénes Somos</h2>
+
+  <div class="about">
+    <p>
+      En <strong>BioDoctor Mantenimiento Biomédico</strong>, somos un equipo de ingenieros especializados en el mantenimiento, calibración y gestión de equipos médicos hospitalarios. Brindamos servicios de mantenimiento preventivo y correctivo, asistencia técnica en quirófanos y asesoría biomédica a clínicas y hospitales de la región.
+    </p>
+
+    <p>
+      Trabajamos bajo principios de ética, compromiso y mejora continua, enfocados en el bienestar del personal médico y la seguridad del paciente.
+    </p>
+  </div>
+
+  <h3 style="color:#004aad; margin-top:30px;">🧭 Misión</h3>
+  <p class="about">
+    Nuestra misión es garantizar la seguridad del paciente y la continuidad operativa de las instituciones de salud mediante servicios integrales de mantenimiento, calibración y gestión tecnológica de equipos médicos. Nos comprometemos a ofrecer soluciones confiables, éticas y personalizadas que promuevan la eficiencia clínica, el cumplimiento normativo y la mejora continua de la ingeniería biomédica hospitalaria.
+  </p>
+
+  <h3 style="color:#004aad; margin-top:30px;">🌅 Visión</h3>
+  <p class="about">
+    Ser una empresa líder en ingeniería biomédica en la región noroeste de México, reconocida por la calidad técnica, la innovación y la confianza de nuestros clientes. Aspiramos a consolidarnos como un referente en mantenimiento hospitalario, contribuyendo al fortalecimiento del sistema de salud mediante tecnología segura, sostenible y orientada al bienestar del paciente.
+  </p>
+</section>
+
+  </div>
+</section>
+
+<section>
+  <h2>Nuestro Equipo</h2>
+  <div class="team">
+
+    <div class="card">
+      <h3>Ing. Francisco Marín López</h3>
+      <p>Ingeniero biomédico con amplia experiencia en mantenimiento hospitalario, inspección funcional y apoyo técnico en cirugías generales, ortopédicas y cardiovasculares. Colaboro en el Centro Médico Excel en Tijuana, B.C. Su enfoque está en la seguridad del paciente y la eficiencia del equipamiento médico.</p>
+      <p><strong>Contacto:</strong> franma0897@gmail.com</p>
+    </div>
+
+    <div class="card">
+      <h3>Ing. Fabiola Alfaro Saldaña</h3>
+      <p>Ingeniera biomédica con experiencia hospitalaria en mantenimiento preventivo, correctivo y gestión técnica de equipos médicos. Ha colaborado en instituciones como Casa Plarre, con experiencia en maquinas de anestesia, monitoreo y soporte quirúrgico. Certificada en uso y manejo de máquinas de anestesia Mindray y Dräger. Su compromiso es mantener los equipos en condiciones óptimas y promover la mejora continua.</p>
+      <p><strong>Contacto:</strong> fabi_alfaro02@outlook.com</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="rating">
+  <h2>Tu Opinión Nos Importa</h2>
+  <p>Califica nuestro servicio y déjanos tus comentarios:</p>
+  <div class="stars">
+   <div class="stars" style="direction: rtl;">
+  <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+  <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+  <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+  <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+  <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+</div>
+
+  </div>
+  <form action="https://formspree.io/f/xeodrqrj">
+    <textarea name="mensaje" placeholder="Escribe aquí tu comentario..."></textarea>
+    <input type="email" name="email" placeholder="Tu correo (opcional)">
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<section class="calendar">
+  <h2>Agenda tu Servicio</h2>
+  <p>Selecciona una fecha disponible para solicitar tu visita técnica o mantenimiento:</p>
+
+  <iframe src="https://calendar.app.google/ZvpyJLoydw9omhoL6"></iframe>
+</section>
+<section class="prices">
+  <h2>Tabulador de Costos por Diagnóstico y Visita a Domicilio</h2>
+  <table>
+    <tr><th>Servicio</th><th>Descripción</th><th>Costo Aproximado (MXN)</th></tr>
+
+    <tr>
+      <td>Equipos básicos o de baja complejidad</td>
+      <td>
+        • Cama hospitalaria simple.<br>
+        • Camillas simples.<br>
+        • Lámpara de exploración.
+      </td>
+      <td>$600 - $800</td>
+    </tr>
+
+    <tr>
+      <td>Equipos de complejidad media</td>
+      <td>
+        • Cama dental / silla odontológica.<br>
+        • Motores y actuadores eléctricos.<br>
+        • Aspiradores, humidificadores.<br>
+        • Bombas de irrigación.
+      </td>
+      <td>$800 - $1,000</td>
+    </tr>
+
+    <tr>
+      <td>Equipos de alta complejidad</td>
+      <td>
+        • Monitores multiparámetro.<br>
+        • Desfibriladores.<br>
+        • Máquinas de anestesia.<br>
+        • Incubadoras, calentadores.
+      </td>
+      <td>$1,000 - $1,500</td>
+    </tr>
+
+    <tr>
+      <td>Equipos estéticos / energías</td>
+      <td>
+        • Láser de diodo.<br>
+        • IPL, radiofrecuencia, cavitación.
+      </td>
+      <td>$1,000 - $1,500</td>
+    </tr>
+
+    <tr>
+      <td>Revisión eléctrica y seguridad</td>
+      <td>Prueba eléctrica, fuga de corriente y seguridad básica del equipo.</td>
+      <td>$1,200 - $1,600</td>
+    </tr>
+
+    <tr>
+      <td>Apoyo Biomédico en Cirugía</td>
+      <td>Supervisión técnica durante procedimientos quirúrgicos.</td>
+      <td>$1,500 - $3,000</td>
+    </tr>
+
+  </table>
+
+  <section>
+  <h2>Términos y Condiciones</h2>
+  <p>A continuación se detallan los términos y condiciones aplicables a los servicios prestados por BioDoctor Mantenimiento Biomédico:</p>
+
+  <ol style="line-height: 1.7; margin-top: 20px;">
+
+    <li><strong>Disponibilidad del servicio</strong>
+      <ul>
+        <li>Todos los servicios están sujetos a disponibilidad del personal técnico.</li>
+        <li>Las fechas y horarios serán confirmados conforme al calendario operativo.</li>
+      </ul>
+    </li>
+
+    <li><strong>Variación de costos</strong>
+      <ul>
+        <li>Los precios pueden variar según el tipo de equipo médico.</li>
+        <li>La complejidad del diagnóstico o reparación puede modificar el costo final.</li>
+        <li>El uso de refacciones o consumibles se cotiza por separado.</li>
+      </ul>
+    </li>
+
+    <li><strong>Cotizaciones</strong>
+      <ul>
+        <li>Se emite una cotización formal antes de la intervención.</li>
+        <li>Debe ser aprobada por el cliente antes de iniciar el servicio.</li>
+        <li>Puede ajustarse si se detectan fallas no visibles inicialmente.</li>
+      </ul>
+    </li>
+
+    <li><strong>Alcance del servicio</strong>
+      <ul>
+        <li>Incluye únicamente las actividades señaladas en la cotización.</li>
+        <li>Solicitudes adicionales serán tratadas como un servicio separado.</li>
+      </ul>
+    </li>
+
+    <li><strong>Garantía</strong>
+      <ul>
+        <li>La mano de obra cuenta con garantía limitada.</li>
+        <li>No aplica si el equipo es manipulado por terceros no autorizados.</li>
+      </ul>
+    </li>
+
+    
+
+    <li><strong>Cancelaciones</strong>
+      <ul>
+        <li>Deben notificarse con al menos 24 horas de anticipación.</li>
+        <li>Puede aplicarse un cargo por reprogramación en caso contrario.</li>
+      </ul>
+    </li>
+
+  </ol>
+</section>
+
+
+
+
+<footer>
+  © 2025 BioDoctor Mantenimiento Biomédico | Tijuana, B.C. | Servicio profesional con confianza y calidad
+</footer>
+
+</body>
+</html>
